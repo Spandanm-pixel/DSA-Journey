@@ -1,0 +1,26 @@
+# DSA Progress Tracker
+
+| No. | Problem | Difficulty | Status | Date Solved | Time Complexity | Space Complexity | Independent? | Hints Used? |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Two Sum | Easy | Solved | 11-12-2026 | O(n) | O(n) | Yes | No |
+| 2 | Contains Duplicate | Easy | Solved | 11-12-2026 | O(n) | O(n) | Yes | No |
+| 3 | Maximum Subarray | Easy | Pending | - | - | - | - | - |
+| 4 | Move Zeroes | Easy | Not Started | - | - | - | - | - |
+
+## Status Legend
+- Solved
+- Pending
+- Not Started
+
+## Progress Summary
+- Total Problems: 62
+- Solved: 2
+- Pending: 1
+- Not Started: 59
+
+## Notes
+- Date Solved: Date on which the problem was completed.
+- Independent: Solved without external help.
+- Hints Used: Whether hints or solutions were consulted.
+- Time Complexity: Runtime complexity.
+- Space Complexity: Auxiliary space complexity.

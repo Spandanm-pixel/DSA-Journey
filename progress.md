@@ -2,7 +2,7 @@
 
 | No. | Problem | Difficulty | Status | Date Solved | Time Complexity | Space Complexity | Independent? | Hints Used? |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Two Sum | Easy | Solved | 11-12-2026 | O(n) | O(n) | Yes | No |
+| 1 | Two Sum | Easy | Solved | 12-12-2026 | O(n2) | O(1) | Yes | No |
 | 2 | Contains Duplicate | Easy | Solved | 11-12-2026 | O(n) | O(n) | Yes | No |
 | 3 | Maximum Subarray | Easy | Pending | - | - | - | - | - |
 | 4 | Move Zeroes | Easy | Not Started | - | - | - | - | - |

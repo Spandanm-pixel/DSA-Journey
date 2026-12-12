@@ -3,8 +3,8 @@
 | No. | Problem | Difficulty | Status | Date Solved | Time Complexity | Space Complexity | Independent? | Hints Used? |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Two Sum | Easy | Solved | 12-12-2026 | O(n2) | O(1) | Yes | No |
-| 2 | Contains Duplicate | Easy | Solved | 11-12-2026 | O(n) | O(n) | Yes | No |
-| 3 | Maximum Subarray | Easy | Pending | - | - | - | - | - |
+| 2 | Contains Duplicate | Easy | Solved | 12-12-2026 | O(n) | O(n) | Yes | Yes |
+| 3 | Maximum Subarray | Medium | Solved | 12-12-1026 | O(n) | O(1) | Yes | No |
 | 4 | Move Zeroes | Easy | Not Started | - | - | - | - | - |
 
 ## Status Legend
@@ -15,8 +15,8 @@
 ## Progress Summary
 - Total Problems: 62
 - Solved: 2
-- Pending: 1
-- Not Started: 59
+- Pending: 
+- Not Started: 
 
 ## Notes
 - Date Solved: Date on which the problem was completed.

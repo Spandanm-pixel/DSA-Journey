@@ -5,7 +5,8 @@
 // Link: https://leetcode.com/problems/remove-element/
 
 // Approach:
-// 
+// Scan from the last digit to the first: set any `9` to `0` and carry left, or increment the first digit less than `9` and return immediately.
+// If all digits were `9`, return a new array of length `n + 1` with `1` at index `0` and `0`s elsewhere.
 
 // Solution:
 class Solution {

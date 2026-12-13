@@ -2,7 +2,7 @@
 // Platform: LeetCode
 // Difficulty: Easy
 // Topic: Array
-// Link: https://leetcode.com/problems/remove-element/
+// Link: https://leetcode.com/problems/plus-one/
 
 // Approach:
 // Scan from the last digit to the first: set any `9` to `0` and carry left, or increment the first digit less than `9` and return immediately.

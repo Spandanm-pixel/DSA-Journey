@@ -8,6 +8,8 @@
 | 4 | Move Zeroes | Easy | Solved | 13-12-2026 | O(n) | O(1) | Yes | No |
 | 5 | Remove duplicate from sorted array |  Easy | Solved | 13-12-2026 | O(n) | O(1) | Yes | Yes |
 | 6 | Remove Element |  Easy | Solved | 13-12-2026 | O(n) | O(1) | Yes | No |
+| 7 | Plus One |  Easy | Solved | 13-12-2026 | O(n) | O(1) | Yes | Yes |
+| 8 | Search Insert Position |  Easy | Solved | 13-12-2026 | O(logn) | O(1) | Yes | No |
 
 
 ## Status Legend
@@ -16,10 +18,10 @@
 - Not Started
 
 ## Progress Summary
-- Total Problems: 62
-- Solved: 2
-- Pending: 
-- Not Started: 
+- Total Problems: --
+- Solved: 8
+- Pending: -
+- Not Started: -
 
 ## Notes
 - Date Solved: Date on which the problem was completed.

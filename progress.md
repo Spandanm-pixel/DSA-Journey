@@ -4,8 +4,11 @@
 |---|---|---|---|---|---|---|---|---|
 | 1 | Two Sum | Easy | Solved | 12-12-2026 | O(n2) | O(1) | Yes | No |
 | 2 | Contains Duplicate | Easy | Solved | 12-12-2026 | O(n) | O(n) | Yes | Yes |
-| 3 | Maximum Subarray | Medium | Solved | 12-12-1026 | O(n) | O(1) | Yes | No |
-| 4 | Move Zeroes | Easy | Not Started | - | - | - | - | - |
+| 3 | Maximum Subarray | Medium | Solved | 12-12-2026 | O(n) | O(1) | Yes | No |
+| 4 | Move Zeroes | Easy | Solved | 13-12-2026 | O(n) | O(1) | Yes | No |
+| 5 | Remove duplicate from sorted array |  Easy | Solved | 13-12-2026 | O(n) | O(1) | Yes | Yes |
+| 6 | Remove Element |  Easy | Solved | 13-12-2026 | O(n) | O(1) | Yes | No |
+
 
 ## Status Legend
 - Solved

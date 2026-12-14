@@ -10,6 +10,8 @@
 | 6 | Remove Element |  Easy | Solved | 13-12-2026 | O(n) | O(1) | Yes | No |
 | 7 | Plus One |  Easy | Solved | 13-12-2026 | O(n) | O(1) | Yes | Yes |
 | 8 | Search Insert Position |  Easy | Solved | 13-12-2026 | O(logn) | O(1) | Yes | No |
+| 9 | Missing Numbers |  Easy | Solved | 14-12-2026 | O(n) | O(1) | Yes | No |
+| 10 | Single Number |  Easy | Solved | 14-12-2026 | O(n) | O(1) | Yes | Yes |
 
 
 ## Status Legend

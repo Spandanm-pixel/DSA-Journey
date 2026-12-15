@@ -12,7 +12,9 @@
 | 8 | Search Insert Position |  Easy | Solved | 13-12-2026 | O(logn) | O(1) | Yes | No |
 | 9 | Missing Numbers |  Easy | Solved | 14-12-2026 | O(n) | O(1) | Yes | No |
 | 10 | Single Number |  Easy | Solved | 14-12-2026 | O(n) | O(1) | Yes | Yes |
-
+| 11 | Majority Element |  Easy | Solved | 15-12-2026 | O(n) | O(1) | Yes | Yes |
+| 12 | Running sum of 1D Array |  Easy | Solved | 15-12-2026 | O(n) | O(1) | Yes | No |
+ 13 | Find Pivot Index |  Easy | Solved | 15-12-2026 | O(n) | O(1) | Yes | No |
 
 ## Status Legend
 - Solved
@@ -21,7 +23,7 @@
 
 ## Progress Summary
 - Total Problems: --
-- Solved: 8
+- Solved: 13
 - Pending: -
 - Not Started: -
 

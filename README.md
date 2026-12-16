@@ -18,7 +18,7 @@ My Data Structures and Algorithms preparation journey using Python and LeetCode.
 
 | Topic | Problems Solved |
 |---|---:|
-| Arrays | 8 |
+| Arrays | 15 |
 | Strings | 0 |
 | Linked Lists | 0 |
 | Stacks and Queues | 0 |
@@ -32,3 +32,17 @@ My Data Structures and Algorithms preparation journey using Python and LeetCode.
 To develop strong problem-solving skills and prepare for technical interviews.
 
 **Platform:** [LeetCode](https://leetcode.com/)
+
+## 1. Arrays – Easy
+
+**Total Questions:** 15
+
+### Concepts Covered
+- Array Traversal
+- Indexing
+- In-place Modification
+- Basic Searching
+- Hash Sets and Dictionaries
+- Prefix Sum Basics
+
+

@@ -14,7 +14,9 @@
 | 10 | Single Number |  Easy | Solved | 14-12-2026 | O(n) | O(1) | Yes | Yes |
 | 11 | Majority Element |  Easy | Solved | 15-12-2026 | O(n) | O(1) | Yes | Yes |
 | 12 | Running sum of 1D Array |  Easy | Solved | 15-12-2026 | O(n) | O(1) | Yes | No |
- 13 | Find Pivot Index |  Easy | Solved | 15-12-2026 | O(n) | O(1) | Yes | No |
+| 13 | Find Pivot Index |  Easy | Solved | 15-12-2026 | O(n) | O(1) | Yes | No |
+| 14 | Best Time to Buy and Sell Stock |  Easy | Solved | 16-12-2026 | O(n) | O(1) | Yes | Yes |
+| 15 | Intersection of Two Arrays II |  Easy | Solved | 16-12-2026 | O(m + n) | O(min(m,n)) | Yes | Yes |
 
 ## Status Legend
 - Solved

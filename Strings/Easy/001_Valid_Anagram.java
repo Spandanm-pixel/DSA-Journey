@@ -9,6 +9,7 @@
 // If final value in hashmap is 0 then its an anagram otherwise not
 
 // Solution:
+import java.util.*;
 class Solution {
     public boolean isAnagram(String s, String t) {
         if(s.length() != t.length())

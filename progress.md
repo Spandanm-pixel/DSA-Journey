@@ -17,6 +17,8 @@
 | 13 | Find Pivot Index |  Easy | Solved | 15-12-2026 | O(n) | O(1) | Yes | No |
 | 14 | Best Time to Buy and Sell Stock |  Easy | Solved | 16-12-2026 | O(n) | O(1) | Yes | Yes |
 | 15 | Intersection of Two Arrays II |  Easy | Solved | 16-12-2026 | O(m + n) | O(min(m,n)) | Yes | Yes |
+| 16 | Valid Anagram |  Easy | Solved | 17-12-2026 | O(n) | O(k) | Yes | Yes |
+
 
 ## Status Legend
 - Solved
@@ -25,7 +27,7 @@
 
 ## Progress Summary
 - Total Problems: --
-- Solved: 13
+- Solved: 15
 - Pending: -
 - Not Started: -
 

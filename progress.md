@@ -18,7 +18,8 @@
 | 14 | Best Time to Buy and Sell Stock |  Easy | Solved | 16-12-2026 | O(n) | O(1) | Yes | Yes |
 | 15 | Intersection of Two Arrays II |  Easy | Solved | 16-12-2026 | O(m + n) | O(min(m,n)) | Yes | Yes |
 | 16 | Valid Anagram |  Easy | Solved | 17-12-2026 | O(n) | O(k) | Yes | Yes |
-
+| 17 | Valid Palingdrome |  Easy | Solved | 18-12-2026 | O(n) | O(n) | Yes | Yes |
+| 18 | Reverse String |  Easy | Solved | 18-12-2026 | O(n) | O(1) | Yes | No |
 
 ## Status Legend
 - Solved
@@ -27,7 +28,7 @@
 
 ## Progress Summary
 - Total Problems: --
-- Solved: 15
+- Solved: 18
 - Pending: -
 - Not Started: -
 

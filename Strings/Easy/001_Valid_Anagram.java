@@ -1,7 +1,7 @@
 // Problem: Valid Anagram
 // Platform: LeetCode
 // Difficulty: Easy
-// Topic: Array
+// Topic: String
 // Link: https://leetcode.com/problems/valid-anagram/
 
 // Approach:

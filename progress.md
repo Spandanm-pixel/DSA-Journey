@@ -20,6 +20,8 @@
 | 16 | Valid Anagram |  Easy | Solved | 17-12-2026 | O(n) | O(k) | Yes | Yes |
 | 17 | Valid Palingdrome |  Easy | Solved | 18-12-2026 | O(n) | O(n) | Yes | Yes |
 | 18 | Reverse String |  Easy | Solved | 18-12-2026 | O(n) | O(1) | Yes | No |
+| 19 | Reverse Vowels of a String |  Easy | Solved | 19-12-2026 | O(n) | O(1) | Yes | No |
+| 20 | Longest Common Prefix |  Easy | Solved | 19-12-2026 | O(S) | O(1) | Yes | No |
 
 ## Status Legend
 - Solved

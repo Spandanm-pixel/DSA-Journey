@@ -25,6 +25,7 @@
 | 21 | First Unique Character in a String |  Easy | Solved | 20-12-2026 | O(n^2) | O(1) | Yes | No |
 | 22 | Find the first index of a first index in a string |  Easy | Solved | 20-12-2026 | O(n.m) | O(1) | Yes | Yes |
 | 23 | Is subsequence |  Easy | Solved | 21-12-2026 | O(n) | O(1) | Yes | No |
+| 24 | Ransome Note |  Easy | Solved | 21-12-2026 | O(m+n) | O(n) | Yes | No |
 
 ## Status Legend
 - Solved
@@ -33,7 +34,7 @@
 
 ## Progress Summary
 - Total Problems: --
-- Solved: 22
+- Solved: 24
 - Pending: -
 - Not Started: -
 

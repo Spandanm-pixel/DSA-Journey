@@ -27,6 +27,7 @@
 | 23 | Is subsequence |  Easy | Solved | 21-12-2026 | O(n) | O(1) | Yes | No |
 | 24 | Ransome Note |  Easy | Solved | 21-12-2026 | O(m+n) | O(n) | Yes | No |
 | 25 | Length of Last Word |  Easy | Solved | 22-12-2026 | O(n) | O(1) | Yes | No |
+| 26 | Roman To Integer |  Easy | Solved | 22-12-2026 | O(n) | O(1) | Yes | Yes |
 
 ## Status Legend
 - Solved
@@ -35,7 +36,7 @@
 
 ## Progress Summary
 - Total Problems: --
-- Solved: 25
+- Solved: 26
 - Pending: -
 - Not Started: -
 

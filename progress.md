@@ -28,6 +28,7 @@
 | 24 | Ransome Note |  Easy | Solved | 21-12-2026 | O(m+n) | O(n) | Yes | No |
 | 25 | Length of Last Word |  Easy | Solved | 22-12-2026 | O(n) | O(1) | Yes | No |
 | 26 | Roman To Integer |  Easy | Solved | 22-12-2026 | O(n) | O(1) | Yes | Yes |
+| 27 | Add Strings |  Easy | Solved | 23-12-2026 | O(max(m, n)) | O(max(m, n)) | Yes | Yes |
 
 ## Status Legend
 - Solved
@@ -36,7 +37,7 @@
 
 ## Progress Summary
 - Total Problems: --
-- Solved: 26
+- Solved: 27
 - Pending: -
 - Not Started: -
 

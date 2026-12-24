@@ -29,6 +29,8 @@
 | 25 | Length of Last Word |  Easy | Solved | 22-12-2026 | O(n) | O(1) | Yes | No |
 | 26 | Roman To Integer |  Easy | Solved | 22-12-2026 | O(n) | O(1) | Yes | Yes |
 | 27 | Add Strings |  Easy | Solved | 23-12-2026 | O(max(m, n)) | O(max(m, n)) | Yes | Yes |
+| 28 | 3Sum | Medium | Solved | 24-12-2026 | O(n^2) | O(1) | Yes | Yes |
+| 29 | Product Of Array Except Self | Medium | Solved | 24-12-2026 | O(n) | O(1) | Yes | No |
 
 ## Status Legend
 - Solved
@@ -37,7 +39,7 @@
 
 ## Progress Summary
 - Total Problems: --
-- Solved: 27
+- Solved: 29
 - Pending: -
 - Not Started: -
 

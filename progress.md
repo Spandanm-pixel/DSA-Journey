@@ -31,6 +31,7 @@
 | 27 | Add Strings |  Easy | Solved | 23-12-2026 | O(max(m, n)) | O(max(m, n)) | Yes | Yes |
 | 28 | 3Sum | Medium | Solved | 24-12-2026 | O(n^2) | O(1) | Yes | Yes |
 | 29 | Product Of Array Except Self | Medium | Solved | 24-12-2026 | O(n) | O(1) | Yes | No |
+| 30 | Container with most water | Medium | Solved | 25-12-2026 | O(n) | O(1) | Yes | No |
 
 ## Status Legend
 - Solved

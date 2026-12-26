@@ -32,6 +32,7 @@
 | 28 | 3Sum | Medium | Solved | 24-12-2026 | O(n^2) | O(1) | Yes | Yes |
 | 29 | Product Of Array Except Self | Medium | Solved | 24-12-2026 | O(n) | O(1) | Yes | No |
 | 30 | Container with most water | Medium | Solved | 25-12-2026 | O(n) | O(1) | Yes | No |
+| 31 | SubArray sum equals k | Medium | Solved | 26-12-2026 | O(n) | O(n) | Yes | Yes |
 
 ## Status Legend
 - Solved
@@ -40,7 +41,7 @@
 
 ## Progress Summary
 - Total Problems: --
-- Solved: 29
+- Solved: 31
 - Pending: -
 - Not Started: -
 

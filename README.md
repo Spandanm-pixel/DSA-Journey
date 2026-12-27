@@ -18,7 +18,7 @@ My Data Structures and Algorithms preparation journey using Python and LeetCode.
 
 | Topic | Problems Solved |
 |---|---:|
-| Arrays | 15 |
+| Arrays | 19 |
 | Strings | 12 |
 | Linked Lists | 0 |
 | Stacks and Queues | 0 |

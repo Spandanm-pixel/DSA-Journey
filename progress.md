@@ -34,6 +34,7 @@
 | 30 | Container with most water | Medium | Solved | 25-12-2026 | O(n) | O(1) | Yes | No |
 | 31 | SubArray sum equals k | Medium | Solved | 26-12-2026 | O(n) | O(n) | Yes | Yes |
 | 32 | Maximum Product subarray | Medium | Solved | 28-12-2026 | O(n) | O(1) | Yes | Yes |
+| 33 | Find Minimum in Rotated Sorted Array | Medium | Solved | 29-12-2026 | O(logn) | O(1) | Yes | No |
 
 ## Status Legend
 - Solved
@@ -42,7 +43,7 @@
 
 ## Progress Summary
 - Total Problems: --
-- Solved: 32
+- Solved: 33
 - Pending: -
 - Not Started: -
 

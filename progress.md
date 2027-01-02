@@ -36,6 +36,7 @@
 | 32 | Maximum Product subarray | Medium | Solved | 28-12-2026 | O(n) | O(1) | Yes | Yes |
 | 33 | Find Minimum in Rotated Sorted Array | Medium | Solved | 29-12-2026 | O(logn) | O(1) | Yes | No |
 | 34 | Sort Colors | Medium | Solved | 30-12-2026 | O(1) | O(1) | Yes | No |
+| 35 | Rotate Image | Medium | Solved | 02-12-2026 | O(n^2) | O(1) | Yes | Yes |
 
 ## Status Legend
 - Solved
